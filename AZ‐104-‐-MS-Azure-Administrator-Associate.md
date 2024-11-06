@@ -27,3 +27,13 @@
 - cmdlets
   - `Get-Verb` - `Get-Command` - `Get-Help` -`Get-Member`
   - `Get-Command -Noun alias*` - `Get-Command -Verb Get -Noun alias*`
+
+## Manage identities and governance in Azure
+
+#### Understand Microsoft Entra ID - 6.11.2024
+- By default, when you create a new Azure subscription by using a Microsoft account, the subscription automatically includes a new Microsoft Entra tenant named Default Directory.
+- The term tenant in this context typically represents a company or organization that signed up for a subscription to a Microsoft cloud-based service. However, from a technical standpoint, the term tenant represents an individual Microsoft Entra instance. Within an Azure subscription, you can create multiple Microsoft Entra tenants.
+- An Azure subscription must be associated with one, and only one, Microsoft Entra tenant. You can associate the same Microsoft Entra tenant with multiple Azure subscriptions.
+- Microsoft Entra users and groups are created in a flat structure, and there are no OUs or GPOs.
+- Microsoft Entra ID doesn't use Kerberos authentication; instead, it uses HTTP and HTTPS protocols such as SAML, WS-Federation, and OpenID Connect for authentication, and uses OAuth for authorization.
+- Active Directory provides the core service of identity management. AD DS is the traditional on-premises solution, whereas Microsoft Entra ID is the cloud-based solution.
