@@ -1,4 +1,4 @@
-[MS Azure Administrator](https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/?practice-assessment-type=certification)
+[AZ-104 - MS Azure Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/?practice-assessment-type=certification)
 
 # AZ-104: Prerequisites for Azure administrators
 
