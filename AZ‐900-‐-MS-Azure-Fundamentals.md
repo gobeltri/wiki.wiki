@@ -2,7 +2,7 @@ https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/
 
 ## Describe Cloud Concepts
 
-#### Describe Cloud Computing - 7.10.24
+#### Describe Cloud Computing - 7.11.24
 - Shared Responsability Model
   + IaaS, PaaS, SaaS
 - Cloud models: Private cloud, Public Cloud, Hybryd Cloud, Multi-cloud
@@ -10,7 +10,7 @@ https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/
 - Consumption Based Model
   + CapEx, OpEx
 
-#### Describe Benefits of using Cloud Services - 7.10.24
+#### Describe Benefits of using Cloud Services - 7.11.24
 - Availability, Scalability 
   + Scale Vertical: Scale up, scale down cpu,ram...
   + Scale Horizontal scale out, scale in vms,containers...
@@ -22,7 +22,7 @@ https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/
   + Management of the cloud: managing cloud resources
   + Management in the cloud: how to manage them (web portal, CLI, APIs, PowerShell)
 
-#### Describe Cloud Service Types - 7.10.24
+#### Describe Cloud Service Types - 7.11.24
 - IaaS: Cloud provider responsible of physical infra and its access to Internet
   + Scenarios: Lift and shift migrations, Testing and deployment
 - PaaS: Cloud provider also maintains OS, DBs and dev tools. Identity, Apps and Network responsible may vary depending on configuration.
