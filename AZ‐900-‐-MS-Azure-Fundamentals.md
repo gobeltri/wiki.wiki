@@ -62,3 +62,42 @@ https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/
     - Management groups can be nested.
     - Scenarios: Create hierarchy that applies a policy (location US Region..), Provide user access to multiple subscriptions (Azure RBAC)
     - 10k MGs supported in a single directory, MG tree supports up to 6 level depth, each MG and Subscription can support only one parent.
+
+#### Describe Azure compute and networking services - 8.11.24
+- Virtual Machines
+  - Virtualize the hardware
+  - Virtual Machine Scale Sets: create and manage a group of identical, load-balanced VMs.
+  - Virtual Machine Availability Sets (various power and network connectivity): grouping in two ways: Update domain / Fault domain
+  - Scenarios: test/dev, running apps in the cloud, extending datacenter to cloud, disaster recovery. 
+  - Custom Script Extension: download and run scripts i.e. to install nginx
+- Azure Virtual Desktop 
+  - Enhance security: MS Entra ID, RBACs. Separated apps and data.
+- Containers
+  - Virtualize the Operating Systems.
+  - Docker and others.
+  - Container cluster orchestration.
+  - Better portability, performance.
+  - Azure Container Instances: PaaS. You simply upload a container and the service runs it for you.
+  - Azure Container Apps: PaaS. Same but with more features such load balancing and scaling.
+  - Azure Kubernetes Service: Container orchestration service. Manages lifecycle of containers.
+  - Scenarios: website with 3 containers: frontend, backend, storage.
+- Azure functions
+  - an event wakes the function, alleviating the need to keep resources provisioned when there are no events.
+  - stateless (default, restart everytime they respond to an event) / stateful (Durable Functions - context passed through the function to track prior activity)
+- Azure App Service
+  - HTTP-based service for hosting we applications (.NET, Java, Ruby, Python....)
+  - Web apps, API apps, WebJobs, Mobile apps
+  - You can choose Wintel or Linux. 
+- Azure virtual networking
+  - Public (public IP addresses) vs Private endpoints (within virtual network and private IP addresses).
+  - Isolation and segmentation: can create multiple isolated virtual networks. Either external or external DNS server.
+  - Internet communications: set public IP adress or putting resource behind a public load balancer.
+  - Communicate between Azure resources - AZ virtual networks.
+  - Communicate with on-prem resources - AZ allows to link resources in on-prem within Azure subscription.
+    - Point-to-site VPNs, site-to-site VPNs, Azure ExpressRoute (private connectivity that doesn't travel over the internet).
+  - Route network traffic (route traffic between subnets) - route tables, Border Gateway Protocol (BGP).
+  - Filter network traffic (filter traffic between subnets) - network security groups, network virtual appliances.
+    - NSG contain rules for ports allowance. `az network nsg rule list`
+  - Connect virtual networks: virtual networking peering. traffic is private and travels on the MS backbone network, never entering public internet.
+    - User-defined routes (UDR)
+- Azure virtual private networks (next...)
