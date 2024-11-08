@@ -30,6 +30,8 @@ https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/
 - SaaS: Client responsible of data placed into app, what devices and what users can access.
   + Scenarios: email, business productivity apps, finance and expense tracking.
 
+## Describe Azure architecture and services
+
 #### Describe the core architectural components of Azure - 8.11.24
 - Azure account > Subscriptions > Resource Groups > Resources
 - Azure free account: free access to popular products for 12 months, credit to use in first 30 days, access to 25+ products always free. Phone number, credit card and MS or GH account.
