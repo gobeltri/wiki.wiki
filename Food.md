@@ -50,7 +50,7 @@
 - Al:
 - Co: Lentejas con puerro, zanahoria, patatas y chorizo
 - Me:
-- Ce: Bacalao a la plancha con puerro y remolacha
+- Ce: Bacalao a la plancha con guisantes y remolacha
 
 ## Martes 12.11.24
 - De:
@@ -64,7 +64,7 @@
 - Al:
 - Co:
 - Me:
-- Ce: Bacalao a la plancha con puerro y remolacha
+- Ce: Bacalao a la plancha con guisantes y remolacha
 
 ## Jueves 14.11.24
 - De:
