@@ -1,17 +1,25 @@
 ## Desayunos
+- Café con leche + Mozzarella con pepino y remolacha + 1 rebanada pan tostado
+- Café con leche + Jamón serrano con pepino + 1 rebanada pan tostado
 
 ## Almuerzos
+- 1 manzana
 
 ## Comidas
-- [ ] Cocido con pollo, ternera, zanahoria, puerro, apio, patatas
+- Lentejas con puerro, zanahoria, patatas y chorizo
+- Cocido con pollo, ternera, zanahoria, puerro, apio, patatas
+- Habichuelas rojas con cebolla, atún, aceite y sal + Picos
 
 ## Meriendas
+- Cereales con leche
 
 ## Cenas
+- Habichuelas rojas con cebolla, atún, aceite y sal + Picos
+- Solomillo de cerdo + Coliflor
 
 ## Planning & Historical
 
-## Viernes (8.11.24)
+## Viernes 8.11.24
 - De: Café con leche + 2 rebanadas pan tostado con jamón y queso
 - Al:
 - Co: Habichuelas rojas con cebolla, atún, aceite y sal + Picos
@@ -30,7 +38,7 @@
 - Al: 1 pieza fruta
 - Co: Caza...
 - Me:
-- Ce:Pescado + Judías verdes
+- Ce: Pescado + Judías verdes
 
 ## Lunes 11.11.24
 - De:
