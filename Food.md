@@ -69,14 +69,14 @@
 ## Jueves 14.11.24
 - De:
 - Al:
-- Co: Restaurace
+- Co: Lentejas con puerro, zanahoria, patatas y chorizo
 - Me:
 - Ce:
 
 ## Viernes 15.11.24
 - De:
 - Al:
-- Co:
+- Co: Marie?
 - Me:
 - Ce:
 
