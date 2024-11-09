@@ -20,6 +20,7 @@
 ## Cenas
 - Habichuelas rojas con cebolla, atún, aceite y sal + Picos
 - Solomillo de cerdo + Coliflor
+- Tortilla francesa + Judías verdes
 
 ## Planning & Historical
 
@@ -42,7 +43,7 @@
 - Al: 1 pieza fruta
 - Co: Caza...
 - Me:
-- Ce: Pescado + Judías verdes
+- Ce: Tortilla francesa + Judías verdes
 
 ## Lunes 11.11.24
 - De:
