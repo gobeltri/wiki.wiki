@@ -4,11 +4,15 @@
 
 ## Almuerzos
 - 1 manzana
+- 1 manzana y un plátano
 
 ## Comidas
 - Lentejas con puerro, zanahoria, patatas y chorizo
 - Cocido con pollo, ternera, zanahoria, puerro, apio, patatas
 - Habichuelas rojas con cebolla, atún, aceite y sal + Picos
+- Garbanzos con espinacas, cebolla y patatas.
+- Estofado de caza con cebolla, zanahoria y patatas
+- Pasta integral con calabaza, setas y nata. Cheddar rallado.
 
 ## Meriendas
 - Cereales con leche
