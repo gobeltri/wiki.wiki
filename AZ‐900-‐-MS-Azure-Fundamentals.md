@@ -63,7 +63,7 @@ https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/
     - Scenarios: Create hierarchy that applies a policy (location US Region..), Provide user access to multiple subscriptions (Azure RBAC)
     - 10k MGs supported in a single directory, MG tree supports up to 6 level depth, each MG and Subscription can support only one parent.
 
-#### Describe Azure compute and networking services - 8.11.24
+#### Describe Azure compute and networking services - 8.11.24, 9.11.24
 - Virtual Machines
   - Virtualize the hardware
   - Virtual Machine Scale Sets: create and manage a group of identical, load-balanced VMs.
@@ -100,4 +100,26 @@ https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/
     - NSG contain rules for ports allowance. `az network nsg rule list`
   - Connect virtual networks: virtual networking peering. traffic is private and travels on the MS backbone network, never entering public internet.
     - User-defined routes (UDR)
-- Azure virtual private networks (next...)
+- Azure virtual private networks
+  - AZ VPN Gateways
+    - allows connect onprem datacenter to virtual networks (site-to-site), individual devices to virtual networks (point-to-site) and virtual networks to other virtual networks (network-to-network).
+    - Only 1-1 VPN Gateway - virtual network.
+  - VPN types:
+    - policy-based: specify statically IP address of packets that should be encrypted through each tunnel
+    - route-based: IPSec tunnels modeled as a network interface or virtual tunnel interface. Preferred for onprem devices. More resilient to topology changes (i.e. new subnets).
+      - Use it for: connections between virtual networks, point-to-site connections, multisite connections, coexistence with an Azure ExpressRoute gateway.
+- High-availability scenarios
+  - Active/standby: default. Failover. few seconds disruption for planned maintenance, 90 seconds for unplanned disruptions.
+  - Active/active: Thanks to introduction of the BGP routing protocol. Here you assign unique public IP address to each instance.
+  - ExpressRoute failover: as ExpressRoute circuits aren't inmune to physical problems, you can also provision a VPN gateway that uses internet as alternative method of connectivity.
+  - Zone-redundant gateways. Uses Standard public IP addresses, instead of Basic public IP addresses.
+- Azure ExpressRoute
+  - Allows to extend on-prem networks into MS cloud over a private connection, with help of connectivity provider. Each location would have its own ExpressRoute circuit.
+  - Benefits: Connectivity to MS cloud services, Global connectivity (across your on-prem sites), Dynamic routing (BGP - Border Gateway Protocol), Built-in redundancy.
+  - Connectivity models: Colocation at cloud exchange (datacenter colocated at a cloud exchange, like an ISP), Point-to-point Ethernet connection, Any-to-any networks (integrate your WAN with Azure by providing connetions), Directly from ExpressRoute sites (100 Gbps or 10Gbps).
+  - Security considerations: data doesn't travel over the internet, however DNS queries, certificate revocation list checking and Azure Content Delivery Network are still sent over public internet.
+- Azure DNS: hosting service for DNS domains.
+  - Reliability and performance, Security, Ease of use.
+  - Customizable virtual networks with private domains. Allows using custom domain names in your Private Virtual Networks, rather than being stuck with Azure provided-names.
+  - Alias records
+  - You can't use Azure DNS to buy a domain name. You can buy it through App Service domains or third-party domain name register. Once bought, they can be hosted in Azure DNS for record management.
