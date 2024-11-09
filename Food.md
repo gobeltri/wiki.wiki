@@ -41,7 +41,7 @@
 ## Domingo 10.11.24
 - De: Café con leche + Jamón serrano con pepino + 1 rebanada pan tostado
 - Al: 1 pieza fruta
-- Co: Caza...
+- Co: Restaurace - Caza...
 - Me:
 - Ce: Tortilla francesa + Judías verdes
 
@@ -50,26 +50,26 @@
 - Al:
 - Co: Lentejas con puerro, zanahoria, patatas y chorizo
 - Me:
-- Ce: Bacalao a la plancha con guisantes y remolacha
+- Ce: Bacalao al horno con patatas y cebolla - https://youtu.be/9ETla1KA8aM?si=iBw8O3_x1omH8Atx
 
 ## Martes 12.11.24
 - De:
 - Al:
-- Co:
+- Co: Bacalao al horno con patatas y cebolla
 - Me:
 - Ce:
 
 ## Miércoles 13.11.24
 - De:
 - Al:
-- Co:
+- Co: Restaurace
 - Me:
-- Ce: Bacalao a la plancha con guisantes y remolacha
+- Ce: 
 
 ## Jueves 14.11.24
 - De:
 - Al:
-- Co:
+- Co: Restaurace
 - Me:
 - Ce:
 
