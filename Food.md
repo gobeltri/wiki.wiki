@@ -57,21 +57,21 @@
 - Al:
 - Co: Bacalao al horno con patatas y cebolla
 - Me:
-- Ce:
+- Ce: Crema de puerro con crutones.
 
 ## Miércoles 13.11.24
 - De:
 - Al:
 - Co: Restaurace
 - Me:
-- Ce: 
+- Ce: Habichuelas con atún, pepino y cebolla.
 
 ## Jueves 14.11.24
 - De:
 - Al:
 - Co: Lentejas con puerro, zanahoria, patatas y chorizo
 - Me:
-- Ce:
+- Ce: Salteado de tofu con guisantes y cebolla.
 
 ## Viernes 15.11.24
 - De:
