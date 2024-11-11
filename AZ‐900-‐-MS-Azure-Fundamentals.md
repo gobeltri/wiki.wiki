@@ -163,3 +163,46 @@ https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/
   - Azure Data Box (async): physical migration to transfer large amounts of data in a quick, inexpensive and reliable way. You can order the DataBox and they send you the device. Max capacity 80 TB.
     - It can be to Azure or from Azure (DR, Sec requirements, migrate back).
   - Small data movements: AzCopy (command-line utility to copy blobs or files, unidirectional), Azure Storage Explorer (standalone app with GUI to manage files), Azure File Sync (bi-directional synced from Windows file server to Azure).
+
+#### Describe Azure identity, access and security - 1.11.24
+- Directory services: MS Entra ID
+  - When you connect your on-prem AD with MS Entra ID, MS can help protect you by detecting suspicious sign-in attempts at no cost.
+  - Authentication (++ self-service password reset, multifactor authentication, custom list of banned passwords, smart lockout devices), Single sign-on, Application management, Device management.
+  - Microsoft Entra Connect: synchronizes changes between on-prem AD and MS Entra ID.
+  - MS Entra Domain Service: provices managed domain services (domain join, group policy, LDA, Kerberos/NLTM authentication). i.e. run legacy applications
+    - You create a MS Entra Domain Services *managed domain* defining a unique namespace (which is the domain name). Two Win Servers domain controllers are then deployed to Azure region.
+    - one-way synchronization from Entra ID to Entra Domain Services, then synchronizes to managed domain.
+- Authentication methods
+  - Single Sign-on (SSO): SSO is only as secure as the initial authenticator, because the subsequent connections are all based on the security of the initial authenticator.
+  - Multifactor authentication (MFA). smth user knows, smth user has, smth user is. MS Entra has this.
+  - Passwordless authentication. You replace the password for smth you have, plus smth you are. Needs setup on a device before it can work. Once registered and enrrolled, then MS knows that computer is yours. Now you only need to provide smth you know or are(PIN/fingerprint).
+    - MS Entra ID offers: Windows Hello for Business, Microsoft Authenticator app, FIDO2 security keys.
+      - Fast Identity Online (FIDO) is an open  standard for passwordless authentication. Typically USB, but could be BT or NFC.
+- Azure external identities
+  - Person, device, service, etc, that is outside your organization. Capabilities:
+    - B2B collaboration: lettting them use their preferred identity to sign-in to your MS or Enterprise applications.
+    - B2B direct connect: establish mutual, two way trust with antoher MS Entra organization.
+    - MS Azure Directory business to customer (B2C).
+- Azure conditional access
+  - Tool that MS Entra ID uses to allow (or deny) access to resources based on identity signals (who the user is, where the user is, what device the user is requesting access from). During sign-in, Conditional Access collects signals from the user, makes decisions basded on those signals, and then enforces that decision by allow/deny or challenge for a multifactor authentication.
+  - Scenarios: require MFA depending on requestor's role, location, network... Require access to services only through approved client applications. Require users to access your application only from managed devices. Block access from untrusted sources (such as locations).
+  - A user might not be challenged for second authentication factor if they're at known location. 
+- Azure role-based access control (RBAC)
+  - Azure provides built-in roles that describe common access rules for cloud resources. You can also define your own roles.
+  - Scope: Management group, single subscription, resource group, singe resource.
+  - Azure RBAC is hierarchical, in that when you grant access at a parent scope, those permissions are inherited by all child scopes
+  - Azure RBAC doesn't enforce access permissions at the application or data level. Application security must be handled by your application.
+- Zero Trust model
+  - Verify explicitely, use least privilege access, assume breach.
+  - Zero Trust model requires every device to authenticate, instead of assuming it's safe for being in the network.
+- Defense-in-depth
+  - The objective of defense-in-depth is to protect information and prevent it from being stolen by those who aren't authorized to access it.
+  - Layers:
+    - Physical security, Identity and access, Perimeter (DDoS, perimeter firewalls), Network, Compute, Application, Data
+- Microsoft Defender for Cloud
+  - monitoring tool for security posture management and threat protection.
+  - Because Defender for Cloud is an Azure-native service, many Azure services are monitored and protected without needing any deployment. However, if you also have an on-premises datacenter or are also operating in another cloud environment...
+  - Azure-native protections: Azure PaaS services, Azure data services, Networks.
+  - Defend hybryd resources. To extend protection to on-prem machines, deploy Azure Arc and enable Defender for Cloud's enhanced security features.
+  - Defend resources running in other clouds (AWS, GCP). AWS tool, Microsoft Defender for Containers, MS Defender for Servers.
+  - Assess, Secure (security posture, score values) and Defend (security alerts)
