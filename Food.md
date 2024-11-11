@@ -49,16 +49,16 @@
 
 ## Lunes 11.11.24
 - De: Lungo s mlekem + Kaiserka con queso, hermelin, lechuga, tomate, mantequilla
-- Al:
+- Al: -
 - Co: Lentejas con puerro, zanahoria, patatas y chorizo
-- Me:
+- Me: Cereales y manzana con leche.
 - Ce: Bacalao al horno con patatas y cebolla - https://youtu.be/9ETla1KA8aM?si=iBw8O3_x1omH8Atx
 
 ## Martes 12.11.24
-- De:
-- Al:
-- Co: Bacalao al horno con patatas y cebolla
-- Me:
+- De: Lungo s mlekem + Kaiserka con queso, hermelin, lechuga, tomate, mantequilla
+- Al: 1 manzana
+- Co: Pasta integral con calabaza, setas y nata. Cheddar rallado.
+- Me: Cereales con plátano y leche.
 - Ce: Crema de puerro y guisantes con crutones.
 
 ## Miércoles 13.11.24
@@ -78,7 +78,7 @@
 ## Viernes 15.11.24
 - De:
 - Al:
-- Co: Marie?
+- Co: Bacalao al horno con patatas y cebolla
 - Me:
 - Ce:
 
