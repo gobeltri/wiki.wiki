@@ -1,6 +1,7 @@
 ## Desayunos
 - Café con leche + Mozzarella con pepino y remolacha + 1 rebanada pan tostado
 - Café con leche + Jamón serrano con pepino + 1 rebanada pan tostado
+- Lungo s mlekem + Kaiserka con queso, hermelin, lechuga, tomate, mantequilla
 
 ## Almuerzos
 - 1 manzana
@@ -21,6 +22,7 @@
 - Habichuelas rojas con cebolla, atún, aceite y sal + Picos
 - Solomillo de cerdo + Coliflor
 - Tortilla francesa + Judías verdes
+- Salteado de tofu con guisantes y cebolla.
 
 ## Planning & Historical
 
@@ -40,13 +42,13 @@
 
 ## Domingo 10.11.24
 - De: Café con leche + Jamón serrano con pepino + 1 rebanada pan tostado
-- Al: 1 pieza fruta
-- Co: Restaurace - Caza...
+- Al: 1 mandarina y 2 galletas
+- Co: Restaurace - Kanci, sipkova omacka, knedliky.
 - Me:
-- Ce: Tortilla francesa + Judías verdes
+- Ce: Salteado de tofu con guisantes y cebolla.
 
 ## Lunes 11.11.24
-- De:
+- De: Lungo s mlekem + Kaiserka con queso, hermelin, lechuga, tomate, mantequilla
 - Al:
 - Co: Lentejas con puerro, zanahoria, patatas y chorizo
 - Me:
@@ -57,7 +59,7 @@
 - Al:
 - Co: Bacalao al horno con patatas y cebolla
 - Me:
-- Ce: Crema de puerro con crutones.
+- Ce: Crema de puerro y guisantes con crutones.
 
 ## Miércoles 13.11.24
 - De:
@@ -71,7 +73,7 @@
 - Al:
 - Co: Lentejas con puerro, zanahoria, patatas y chorizo
 - Me:
-- Ce: Salteado de tofu con guisantes y cebolla.
+- Ce: Tortilla francesa + Judías verdes
 
 ## Viernes 15.11.24
 - De:
