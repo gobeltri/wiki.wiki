@@ -164,7 +164,7 @@ https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/
     - It can be to Azure or from Azure (DR, Sec requirements, migrate back).
   - Small data movements: AzCopy (command-line utility to copy blobs or files, unidirectional), Azure Storage Explorer (standalone app with GUI to manage files), Azure File Sync (bi-directional synced from Windows file server to Azure).
 
-#### Describe Azure identity, access and security - 1.11.24
+#### Describe Azure identity, access and security - 11.11.24
 - Directory services: MS Entra ID
   - When you connect your on-prem AD with MS Entra ID, MS can help protect you by detecting suspicious sign-in attempts at no cost.
   - Authentication (++ self-service password reset, multifactor authentication, custom list of banned passwords, smart lockout devices), Single sign-on, Application management, Device management.
@@ -209,7 +209,7 @@ https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/
 
 ## Describe Azure management and governance
 
-#### Describe cost management in Azure (12.11.24)
+#### Describe cost management in Azure - 12.11.24
 - Azure also offers the ability to commit to using a set amount of cloud resources in advance and receiving discounts on those “reserved” resources, in some cases up to 72 percent.
 - Pricing Calculator: designed to give you an estimated cost for provisioning resources in Azure. You don't need an Azure subscription to use it.
 - TCO (total cost of ownership) calculator: designed to help you compare the costs for running an on-premises infrastructure compared to an Azure Cloud infrastructure. You don't need an Azure subscription to use it.
