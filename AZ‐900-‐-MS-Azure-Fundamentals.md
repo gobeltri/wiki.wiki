@@ -222,3 +222,22 @@ https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/
   + You can use Azure Policy to enforce tagging rules and conventions. For example, you can require that certain tags be added to new resources as they're provisioned.
   + Resources don't inherit tags from subscriptions and resource groups, meaning that you can apply tags at one level and not have those tags automatically show up at a different level.
   + A resource tag consists of a name and a value. You can assign one or more tags to each Azure resource. ie. (CostCenter, AppName, Owner, Impact...)
+
+#### Describe features and tools in Azure for Governance and compliance - 12.11.24
+- Microsoft Purview is a family of data governance, risk, and compliance solutions that helps you get a single, unified view into your data.
+  + automated data discovery, sensitive data classification, end-to-end data lineage.
+  + Risk and compliance
+  + Unified data governance - help manage on-prem , multicoud and SaaS data.
+- Azure Policy enables you to create, assign, and manage policies that control or audit your resources. These policies enforce different rules across your resource configurations so that those configurations stay compliant with corporate standards.
+  + Initiative: Group of related policies.
+  + At any level: resource, RG, subscription...
+  + Azure Policies are inherited.
+  + Comes with built-in policy and initiative definitions for Storage, Networking, Compute, Security Center and Monitoring.
+  + Integrates with Azure DevOps pipelines.
+- Resource locks - prevents resources from being accidentally deleted or changed.
+  + can be applied at any level, inherited.
+  1. Delete - prevents users from delete resource
+  2. ReadOnly - prevents users from update or delete resource.
+  + To modify a locked resource, you must first remove the lock
+- Service Trust portal - provides access to various content, tools, and other resources about Microsoft security, privacy, and compliance practices. - https://servicetrust.microsoft.com/
+  + To access some of the resources on the Service Trust Portal, you must sign in as an authenticated user with your Microsoft cloud services account (Microsoft Entra organization account)
