@@ -1,4 +1,11 @@
-https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/?practice-assessment-type=certification
+## Resources
+- https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/?practice-assessment-type=certification
+
+- [AZ-900 (Azure Fundamentals) | Get Certified in just 6 hours | (Exam Cram💡)](https://www.youtube.com/watch?v=_WWJJYGF9ts) Aqui aparecen muchas preguntas del examen
+ 
+- [Microsoft Azure Fundamentals Certification Course (AZ-900) UPDATED – Pass the exam in 8 hours! - YouTube](https://www.youtube.com/watch?v=5abffC-K40c) la teoria lo mire con este tio
+
+------
 
 ## Describe Cloud Concepts
 
