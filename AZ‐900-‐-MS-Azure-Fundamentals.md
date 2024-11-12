@@ -241,3 +241,25 @@ https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/
   + To modify a locked resource, you must first remove the lock
 - Service Trust portal - provides access to various content, tools, and other resources about Microsoft security, privacy, and compliance practices. - https://servicetrust.microsoft.com/
   + To access some of the resources on the Service Trust Portal, you must sign in as an authenticated user with your Microsoft cloud services account (Microsoft Entra organization account)
+
+#### Describe features and tools for managing and deploying Azure resources - 12.11.24
+- Azure Portal, Azure Cloud Shell (PowerShell-cmdlets, CLI)
+- Azure Arc - In utilizing Azure Resource Manager (ARM), Arc lets you extend your Azure compliance and monitoring to your hybrid and multi-cloud configurations. Azure Arc simplifies governance and management by delivering a consistent multi-cloud and on-premises management platform.
+  + Currently Azure Arc allows you to manage this outside of Azure: Servers, Kubernetes clusters, Azure data services, SQL Server, Virtual machines (preview).
+- Azure Resource manager and Azure ARM Templates - deployment and management service for Azure. Anytime you do anything with your Azure resources, ARM is involved.
+  + Manage your infrastructure through declarative templates rather than scripts. A Resource Manager template is a JSON file that defines what you want to deploy to Azure.
+- Infrastructure as code - Infrastructure as code is a concept where you manage your infrastructure as lines of code. As you get more comfortable in the cloud, you can use the infrastructure as code concept to manage entire deployments using repeatable templates and configurations. ARM templates and Bicep are two examples of using infrastructure as code with the Azure Resource Manager to maintain your environment.
+  + ARM Templates (json). Posibility of nesting templates on another, also add PowerSHell or Bash scripts. Declarative syntax.
+  + Bicep (json) - simpler, more concise style.
+
+#### Describe monitoring tools in Azure - 12.11.24
+- Azure Advisor - Azure Advisor evaluates your Azure resources and makes recommendations to help improve reliability, security, and performance, achieve operational excellence, and reduce costs. - Reliability, Security, Performance, Operational Excellence, Cost.
+- Azure Service Health - Azure Status (Azure globally), Service Health (focuses on services and regions you are using, outages and so on, alerts), Resource Health (tailored to your actual resources).
+- Azure Monitor - Azure Monitor is a platform for collecting data on your resources, analyzing that data, visualizing the information, and even acting on the results. Azure resources, on-prem resources and some multi-cloud resources.
+  + Azure Log Analytics - Azure Log Analytics is the tool in the Azure portal where you’ll write and run log queries on the data gathered by Azure Monitor. supports both simple, complex queries, and data analysis. 
+  + Azure Monitor Alerts - You set the alert conditions, the notification actions, and then Azure Monitor Alerts notifies when an alert is triggered. Depending on your configuration, Azure Monitor Alerts can also attempt corrective action.
+    ++ Azure Monitor Alerts use action groups to configure who to notify and what action to take. An action group is simply a collection of notification and action preferences that you associate with one or multiple alerts. Azure Monitor, Service Health, and Azure Advisor all use actions groups to notify you when an alert has been triggered.
+  + Application insights - monitors your web applications. 
+    + You can either install an SDK in your application, or you can use the Application Insights agent. The Application Insights agent is supported in C#.NET, VB.NET, Java, JavaScript, Node.js, and Python.
+    + Once installed: request rates, response times... dependency rates, failure rates.. page views and load performance... AJAX calls from we pages....Performance counter from Win or Linux servers, such CPU, memory, network...
+    + It allows configuration to periodically send synthetic requests allowing to check status and monitor even in periods of low activity.
