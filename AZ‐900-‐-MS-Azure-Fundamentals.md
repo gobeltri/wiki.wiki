@@ -206,3 +206,19 @@ https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/
   - Defend hybryd resources. To extend protection to on-prem machines, deploy Azure Arc and enable Defender for Cloud's enhanced security features.
   - Defend resources running in other clouds (AWS, GCP). AWS tool, Microsoft Defender for Containers, MS Defender for Servers.
   - Assess, Secure (security posture, score values) and Defend (security alerts)
+
+## Describe Azure management and governance
+
+#### Describe cost management in Azure (12.11.24)
+- Azure also offers the ability to commit to using a set amount of cloud resources in advance and receiving discounts on those “reserved” resources, in some cases up to 72 percent.
+- Pricing Calculator: designed to give you an estimated cost for provisioning resources in Azure. You don't need an Azure subscription to use it.
+- TCO (total cost of ownership) calculator: designed to help you compare the costs for running an on-premises infrastructure compared to an Azure Cloud infrastructure. You don't need an Azure subscription to use it.
+- Cost Management provides the ability to quickly check Azure resource costs, create alerts based on resource spend (budget alerts, credit alerts, department spending quota alerts), and create budgets that can be used to automate management of resources.
+  + Azure Consumption API
+- A budget is where you set a spending limit for Azure. You can set budgets based on a subscription, resource group, service type, or other criteria. When you set a budget, you will also set a budget alert.
+  + A more advanced use of budgets enables budget conditions to trigger automation that suspends or otherwise modifies resources once the trigger condition has occurred.
+- Resource tags are another way to organize resources. Tags provide extra information, or metadata, about your resources.
+  + You can add, modify, or delete resource tags through Windows PowerShell, the Azure CLI, Azure Resource Manager templates, the REST API, or the Azure portal.
+  + You can use Azure Policy to enforce tagging rules and conventions. For example, you can require that certain tags be added to new resources as they're provisioned.
+  + Resources don't inherit tags from subscriptions and resource groups, meaning that you can apply tags at one level and not have those tags automatically show up at a different level.
+  + A resource tag consists of a name and a value. You can assign one or more tags to each Azure resource. ie. (CostCenter, AppName, Owner, Impact...)
