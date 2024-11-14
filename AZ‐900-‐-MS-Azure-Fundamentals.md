@@ -37,6 +37,7 @@
 - SaaS: Client responsible of data placed into app, what devices and what users can access.
   + Scenarios: email, business productivity apps, finance and expense tracking.
 
+----
 ## Describe Azure architecture and services
 
 #### Describe the core architectural components of Azure - 8.11.24
