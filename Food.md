@@ -4,8 +4,7 @@
 - Lungo s mlekem + Kaiserka con queso, hermelin, lechuga, tomate, mantequilla
 
 ## Almuerzos
-- 1 manzana
-- 1 manzana y un plátano
+- Fruta
 
 ## Comidas
 - Lentejas con puerro, zanahoria, patatas y chorizo
@@ -16,7 +15,8 @@
 - Pasta integral con calabaza, setas y nata. Cheddar rallado.
 
 ## Meriendas
-- Cereales con leche
+- Cereales con fruta, semillas y leche.
+- Yogur con fruta y semillas.
 
 ## Cenas
 - Habichuelas rojas con cebolla, atún, aceite y sal + Picos
@@ -57,29 +57,29 @@
 ## Martes 12.11.24
 - De: Lungo s mlekem + Kaiserka con queso, hermelin, lechuga, tomate, mantequilla
 - Al: 1 manzana
-- Co: Pasta integral con calabaza, setas y nata. Cheddar rallado.
+- Co: Bacalao al horno con patatas y cebolla.
 - Me: Cereales con plátano y leche.
 - Ce: Crema de puerro y guisantes con crutones.
 
 ## Miércoles 13.11.24
-- De:
-- Al:
-- Co: Restaurace
-- Me:
-- Ce: Habichuelas con atún, pepino y cebolla.
+- De: Lungo s mlekem + Kaiserka con queso, hermelin, lechuga, tomate, mantequilla
+- Al: -
+- Co: Restaurace - Drstkova polevka + Vypecky s hranolkama
+- Me: Cereales con fruta y semillas
+- Ce: Tortilla francesa + Judías verdes. 
 
 ## Jueves 14.11.24
-- De:
-- Al:
-- Co: Lentejas con puerro, zanahoria, patatas y chorizo
-- Me:
-- Ce: Tortilla francesa + Judías verdes
+- De: Cafe con leche + 2 tostadas con tomate y jamón york
+- Al: 1 plátano
+- Co: Pasta integral con calabaza, setas y nata. Cheddar rallado.
+- Me: Cereales con fruta y semillas
+- Ce: Habichuelas con atún, pepino y cebolla.
 
 ## Viernes 15.11.24
-- De:
+- De: Cafe con leche + 2 tostadas con tomate y jamón york
 - Al:
-- Co: Bacalao al horno con patatas y cebolla
-- Me:
+- Co: Lentejas con puerro, zanahoria, patatas y chorizo.
+- Me: Cereales con fruta, semillas y leche.
 - Ce:
 
 ## Sábado 16.11.24
