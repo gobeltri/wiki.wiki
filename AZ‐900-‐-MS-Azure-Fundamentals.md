@@ -1,9 +1,9 @@
 ## Resources
 - https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/?practice-assessment-type=certification
 
-- [AZ-900 (Azure Fundamentals) | Get Certified in just 6 hours | (Exam Cram💡)](https://www.youtube.com/watch?v=_WWJJYGF9ts) Aqui aparecen muchas preguntas del examen
+- [AZ-900 (Azure Fundamentals) | Get Certified in just 6 hours | (Exam Cram💡)](https://www.youtube.com/watch?v=_WWJJYGF9ts)
  
-- [Microsoft Azure Fundamentals Certification Course (AZ-900) UPDATED – Pass the exam in 8 hours! - YouTube](https://www.youtube.com/watch?v=5abffC-K40c) la teoria lo mire con este tio
+- [Microsoft Azure Fundamentals Certification Course (AZ-900) UPDATED – Pass the exam in 8 hours! - YouTube](https://www.youtube.com/watch?v=5abffC-K40c)
 
 ------
 
@@ -214,6 +214,8 @@
   - Defend resources running in other clouds (AWS, GCP). AWS tool, Microsoft Defender for Containers, MS Defender for Servers.
   - Assess, Secure (security posture, score values) and Defend (security alerts)
 
+-----
+
 ## Describe Azure management and governance
 
 #### Describe cost management in Azure - 12.11.24
@@ -270,3 +272,31 @@
     + You can either install an SDK in your application, or you can use the Application Insights agent. The Application Insights agent is supported in C#.NET, VB.NET, Java, JavaScript, Node.js, and Python.
     + Once installed: request rates, response times... dependency rates, failure rates.. page views and load performance... AJAX calls from we pages....Performance counter from Win or Linux servers, such CPU, memory, network...
     + It allows configuration to periodically send synthetic requests allowing to check status and monitor even in periods of low activity.
+
+------
+
+## Exam Cram
+https://www.youtube.com/watch?v=_WWJJYGF9ts
+
+#### Part 1 (1-10)
+- Azure Dev/Test Lab (custom virtual machines on a weekly basis, linux and Win, deleting every week).
+...
+
+#### Part 2 (11-25)
+- Expenditure models: CapEx vs OpEx (cloud). Elastic expenditure doesn't exist.
+- Automatically create resources: ARM templates
+- Sync all AD users to Azure AD: best way to migrate seamlessly users from on-prem (shutting down on-prem detacenter)
+- Support plans: Basic, Developer (architecture support - general guidance), Standard, Professional Direct. Premier support doesn't exist.
+- IaaS (virtual machines) vs PaaS vs SaaS
+- Build, test and deploy predictive analytics solution > Azure Machine Learning Studio
+- SLAs for Virtual Machines: 99.99% (2+ instances, 2+ Availability Zones), 99.95% (2 instances in same availability set), 99.9% (1 instance, Premium SSD/Ultra Disk), 99.5% (1 instance, standard SSD Disks), 95% (1 instance, HDD disks).
+- Azure Dev/Test Lab (custom virtual machines on a weekly basis, linux and Win, deleting every week).
+- Microsoft Managed Desktop
+
+#### Part 3 (26-40)
+- Support plans that allows to open support requests > All support plans allow it (Basic, Developer, Standard, Professional Direct).
+- Az Storage Redundancy (LRS, ZRS, GRS/RA-GRS, GZRS/RA-GZRS)
+- Powershell Core can be installed on Windows, Linux and MacOs. Then you can use PowerShell there.
+- Classic Subscription - 1 Subscription can have only 1 Account Administrator per Azure account!
+- Availability zones CANNOT be implemented in all Azure regions
+- Availability zones are designed to provide reliability and resiliency, not to replicate data.
