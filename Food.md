@@ -2,6 +2,7 @@
 - Café con leche + Mozzarella con pepino y remolacha + 1 rebanada pan tostado
 - Café con leche + Jamón serrano con pepino + 1 rebanada pan tostado
 - Lungo s mlekem + Kaiserka con queso, hermelin, lechuga, tomate, mantequilla
+- 20g whey protein + 50g oats + 20g almond butter + 2 whole eggs + cinnamon + 100g berries
 
 ## Almuerzos
 - Fruta
@@ -73,21 +74,21 @@
 - Al: 1 plátano
 - Co: Pasta integral con calabaza, setas y nata. Cheddar rallado.
 - Me: Cereales con fruta y semillas
-- Ce: Habichuelas con atún, pepino y cebolla.
+- Ce: Crema de puerro y guisantes con crutones.
 
 ## Viernes 15.11.24
-- De: Cafe con leche + 2 tostadas con tomate y jamón york
+- De: Lungo s mlekem + naplneny rohlík
 - Al:
 - Co: Lentejas con puerro, zanahoria, patatas y chorizo.
 - Me: Cereales con fruta, semillas y leche.
-- Ce:
+- Ce: Seitán con verduras salteadas.
 
 ## Sábado 16.11.24
 - De:
 - Al:
-- Co:
+- Cocido con pollo, ternera, zanahoria, puerro, apio, patatas
 - Me:
-- Ce:
+- Ce: Habichuelas con atún, pepino y cebolla.
 
 ## Domingo 17.11.24
 - De:
