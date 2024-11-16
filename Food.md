@@ -28,10 +28,43 @@
 - Solomillo de cerdo + Coliflor
 - Tortilla francesa + Judías verdes
 - Salteado de tofu con guisantes y cebolla.
+- Salmón con puré de patatas y pepinillos.
 
 --
 
 # Planning & Historical
+
+## 18.11.24 - 24.11.24
+
+#### Lunes
+- Co: Restaurace - 
+- Ce: Seitán con verduras salteadas.
+
+#### Martes
+- Co: Cocido con pollo, ternera, zanahoria, puerro, apio, patatas
+- Ce: Tortilla francesa + Judías verdes.
+
+#### Miércoles
+- Co: Restaurace -
+- Ce: Crema de puerro con crutones.
+
+#### Jueves
+- Co: Restaurace -
+- Ce: Habichuelas con atún, pepino y cebolla.
+
+#### Viernes
+- Co: Estofado de caza con cebolla, zanahoria y patatas
+- Ce: Salteado de tofu con **calabacín** y cebolla.
+
+#### Sábado
+- Co: 
+- Ce: 
+
+#### Domingo
+- Co: 
+- Ce: 
+
+---
 
 ## 11.11.24 - 17.11.24
 
@@ -82,7 +115,7 @@
 - Al: 1 manzana.
 - Co: Arroz con hígado de pollo, puerro y cebolla.
 - Me: Cereales con fruta y semillas
-- Ce: Habichuelas con atún, pepino y cebolla.
+- Ce: Salmón con puré de patatas y pepinillos.
 
 ---
 ## 4.11.24 - 10.7.24
