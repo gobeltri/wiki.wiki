@@ -38,14 +38,14 @@
 
 #### Lunes
 - Co: Restaurace - 
-- Ce: Seitán con verduras salteadas.
+- Ce: Tofu con calabacín y cebolla.
 
 #### Martes
 - Co: Cocido con pollo, ternera, zanahoria, puerro, apio, patatas
-- Ce: Tortilla francesa + Judías verdes.
+- Ce: Tortilla francesa + Brócoli.
 
 #### Miércoles
-- Co: Restaurace -
+- Co: Arroz con puerro e hígados.
 - Ce: Crema de puerro con crutones.
 
 #### Jueves
@@ -58,7 +58,7 @@
 
 #### Sábado
 - Co: 
-- Ce: 
+- Ce: CHEAT - Raclette
 
 #### Domingo
 - Co: 
@@ -115,7 +115,7 @@
 - Al: 1 manzana.
 - Co: Arroz con hígado de pollo, puerro y cebolla.
 - Me: Cereales con fruta y semillas
-- Ce: Salmón con puré de patatas y pepinillos.
+- Ce: Salmón con boniatos y berenjenas.
 
 ---
 ## 4.11.24 - 10.7.24
