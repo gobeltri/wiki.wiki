@@ -301,3 +301,9 @@ https://www.youtube.com/watch?v=_WWJJYGF9ts
 - Classic Subscription - 1 Subscription can have only 1 Account Administrator per Azure account!
 - Availability zones CANNOT be implemented in all Azure regions
 - Availability zones are designed to provide reliability and resiliency, not to replicate data.
+
+#### Part 4 (41-55)
+- Azure AD Identity Protection - when you want to prompt user to change password once they connect from unidentified IP address. Also: Malware linked IP address, leaked credentials, unfamiliar sign-in processes.
+- Azure AD Privileged identity Management - service that allows you to manage, control and sometimes even monitor the access to important resources within your organization.
+- Network security groups (NSGs) - filters network traffic to and from Azure resources in an Azure virtual network. 
+- * Attack >> DDoS, Rules >> Firewall, Allow|Deny >> NSG
