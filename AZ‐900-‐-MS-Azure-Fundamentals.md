@@ -307,3 +307,23 @@ https://www.youtube.com/watch?v=_WWJJYGF9ts
 - Azure AD Privileged identity Management - service that allows you to manage, control and sometimes even monitor the access to important resources within your organization.
 - Network security groups (NSGs) - filters network traffic to and from Azure resources in an Azure virtual network. 
 - * Attack >> DDoS, Rules >> Firewall, Allow|Deny >> NSG
+
+#### Part 5 (56-70)
+- Scale up (CPU, memory, disk space...) vs scale out (VM instances).
+
+#### Part 6 (71-85)
+- Multiple subscriptions can trust the same Azure Active Directory (Azure AD). Each subscription can only trust a single directory.
+- You can transfer an Azure subscription to a different Azure AD directory.
+- Azure Synapse has high availability built into the platform. This is a PaaS offering, Analytics service with data warehouse and Big Data analytics. For any of the PaaS offerings that statement is correct. Azure Synapse is evolved from Azure SQL Data Warehouse.
+- Scale set: Allow you to create and manage n load-balance VMs.
+
+#### Part 7 (86-100)
+- Management groups: containers that help you manage access, policy and compliance across multiple subscriptions. It's above subscriptions in hierarchy.
+- Storage solutions for Big data: Azure Data Lake and Azure Synapse Analytics (not Azure Cosmos DB).
+- Azure backup is PaaS.
+- PaaS solution can be provided with additional memory changeing pricing tier.
+- PaaS solution can be configured to automatically scale the number of instances based on demand.
+- Azure Event Hubs - you can use to collect events from multiple resources into a centralized repository. - A big data streaming platform and event ingestion service.
+- Azure Repos / Azure Repositories - provides a set of version control tools to manage code - Get unlimited cloud-hosted private Git repos for your project
+- Azure Monitor - view service failure on your VMs.
+- Availability Zone has physically separate locations across >> within a single Azure region. ??
