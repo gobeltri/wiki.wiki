@@ -37,28 +37,28 @@
 ## 18.11.24 - 24.11.24
 
 #### Lunes
-- Co: Restaurace - 
-- Ce: Tofu con calabacín y cebolla.
+- Co: Restaurace - Pasta con carne picada y habichuelas.
+- Ce: Salteado de setas con calabacín y cebolla.
 
 #### Martes
-- Co: Cocido con pollo, ternera, zanahoria, puerro, apio, patatas
+- Co: Cocido de garbanzos con pollo, ternera, zanahoria, puerro, apio, patatas
 - Ce: Tortilla francesa + Brócoli.
 
 #### Miércoles
 - Co: Arroz con puerro e hígados.
-- Ce: Crema de puerro con crutones.
+- Ce: Sopa de cocido con fideos.
 
 #### Jueves
-- Co: Restaurace -
-- Ce: Habichuelas con atún, pepino y cebolla.
+- Co: Pollo asado con patatas cocidas.
+- Ce: Salteado de tofu con judías verdes.
 
 #### Viernes
-- Co: Estofado de caza con cebolla, zanahoria y patatas
-- Ce: Salteado de tofu con **calabacín** y cebolla.
+- Co: Ensalada de habichuelas con atún y cebolla.
+- Ce: Tortilla francesa con coliflor hervida.
 
 #### Sábado
-- Co: 
-- Ce: CHEAT - Raclette
+- Co: Lentejas con zanahoria, puerro y patata.
+- Ce: CHEAT - Raclette session
 
 #### Domingo
 - Co: 
