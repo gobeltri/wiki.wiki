@@ -351,3 +351,15 @@ https://www.youtube.com/watch?v=_WWJJYGF9ts
 - Multiple Azure VMs, give access to an on-prem network > You need a virtual network gateway and a gateway subnet. 
 
 #### Part 10 (131-140)
+- Azure Resource Manager templates (ARM templates) : common platform for deploying objects to a cloud infrastructure and for implementing consistency across the Azure environment.
+- Azure machine Learning designer: train and deploy models in Azure Machine Learning
+- Azure HDInsight: Open source framework for the distributed processing and analysis of big data sets in clusters.
+
+#### Part 11 (141-150)
+- Azure Sentinel > Microsoft Sentinel: security, detects threats, investigate, respond. Can use playbooks.
+- Serverless computing solution to send emails based on a rule > a logic app.
+- CDN (Content delivery network): distributed network of servers, efficiently, best video playback experience.
+- Composite SLA for a solution: multiply 99.99%*99.95%=9994.00005/100=99.94%
+- Azure Reservation - CANNOT be done on a specific datacenter, only at a Region level.
+
+#### Part 12 (151-166)
