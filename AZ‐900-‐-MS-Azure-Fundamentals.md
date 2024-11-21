@@ -281,8 +281,12 @@ https://www.youtube.com/watch?v=_WWJJYGF9ts
 
 #### Part 1 (1-10)
 - Azure Dev/Test Lab (custom virtual machines on a weekly basis, linux and Win, deleting every week).
-...
-
+- P2S (Point-to-site) VPN : to allow remote workers acess a virtual network on Azure.
+- Admin credentials concerns encrypted when automating server seployment to azure > Azure KeyVault
+- Azure Information Protection (AIP): Cloud based solution that enables organizations to discover, classify and protect documents and emails by applying labels to them.
+- Basic tier plan: 10GB, 3 instances, Standard: 50GB+Autoscale+Virtual Network, 10 instances
+- Azure Machine Learning Studio: build, test and deploy predictive analytics (AI)
+- Azure Government: US Gov entity and contractors
 #### Part 2 (11-25)
 - Expenditure models: CapEx vs OpEx (cloud). Elastic expenditure doesn't exist.
 - Automatically create resources: ARM templates
@@ -297,7 +301,7 @@ https://www.youtube.com/watch?v=_WWJJYGF9ts
 #### Part 3 (26-40)
 - Support plans that allows to open support requests > All support plans allow it (Basic, Developer, Standard, Professional Direct).
 - Az Storage Redundancy (LRS, ZRS, GRS/RA-GRS, GZRS/RA-GZRS)
-- Powershell Core can be installed on Windows, Linux and MacOs. Then you can use PowerShell there.
+- Powershell Core can be installed on Windows, Linux and MacOs. Then you can use PowerShell there. On MacOS, Azure Az PowerShell module !! PowerSHell 7.06 LTS and PowerShell 7.1.3 or higher !!
 - Classic Subscription - 1 Subscription can have only 1 Account Administrator per Azure account!
 - Availability zones CANNOT be implemented in all Azure regions
 - Availability zones are designed to provide reliability and resiliency, not to replicate data.
@@ -363,3 +367,24 @@ https://www.youtube.com/watch?v=_WWJJYGF9ts
 - Azure Reservation - CANNOT be done on a specific datacenter, only at a Region level.
 
 #### Part 12 (151-166)
+- https://azurecharts.com/
+- Powershell Core can be installed on Windows, Linux and MacOs. Then you can use PowerShell there. On MacOS, Azure Az PowerShell module !! PowerSHell 7.06 LTS and PowerShell 7.1.3 or higher !!
+- Collect events from multiple resources in a centralized repository > Azure Event Hubs, it's not Azure Monitor
+- Basic tier plan: 10GB, 3 instances, Standard: 50GB+Autoscale+Virtual Network, 10 instances
+
+#### Part 13 (167-191)
+- What you use in MS Sentinel to see visualization of an incident with related to alert and entities > investigation graph
+- IoT solution high security microcontroller and Linux based application in Azure > Azure Sphere
+- Service lifecycle > Development (private preview?) > public preview > GA
+- Microsoft Trust Center: NOT part of Azure Security Center. It's open site, you don't need a subscription. Provides information about the Azure compliance offerings.
+- Azure Key Vault is used to store app secrets, and NOT user secrets
+- Azure Cost Management: you can view costs associated to MGs, also costs associated to RGs, also to view usage of VMs during the last 3 months.
+- Trust Center: check Security, Privacy and Compliance for any project, when migrating to cloud and so on...
+- Azure Policy helps orgs to > enfore organizational standards and to assess compliance at scale.
+- Estimate the cost before making a migration to cloud is > TCO, and not Cost Management.
+- You can access Compliance manageer from > Microsoft 365 compliance center.
+- You CANNOT merge 2 subscriptions in Azure.
+- Can you move a VM from one subscription to another? > Yes
+- Manage ports accessing apps > NSG (Network Security Group)
+
+
