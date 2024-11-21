@@ -327,3 +327,27 @@ https://www.youtube.com/watch?v=_WWJJYGF9ts
 - Azure Repos / Azure Repositories - provides a set of version control tools to manage code - Get unlimited cloud-hosted private Git repos for your project
 - Azure Monitor - view service failure on your VMs.
 - Availability Zone has physically separate locations across >> within a single Azure region. ??
+
+#### Part 8 (101-115)
+- Azure Service Health - Not about your application, but general Azure health. you can see everything happening in an azure environment. You can create alerts if an Azure service fails.
+- https://portal.azure.com is the Azure portal URL.
+- site-to-site VPN connection (connectivity between on-prem and azure): You need to setup first a local network gateway (represents on-prem location for routing purposes).
+- A virtual network can have multiple ipaddress space and multiple subnet. Azure automatically routes between subnets. If you want to have a separate network segment, you need another virtual network.
+- Resource Groups
+  + Resources inside DO NOT need to be in same location. 
+  + tags - Resources in a RG DO NOT inherit those tags.
+- Which tools to use to run the CLI: Command Prompt and Windows PowerShell
+- Azure Databricks is an Apache Spark-based analytics service.
+
+#### Part 9 (116-130)
+- RBAC - User Access Adminitrator - Manage user access to Azure resoures. Other roles are Owner, Contributor and Reader.
+- Which service to store certificates - Azure Key Vault
+- Azure Storage - at least 3 copies, not automatically backed up to another datacenter, limits are much higher than 2TB
+- Some regions DO NOT support availability zones.
+- Minimum to have availability of 99.99% > 2 VMs and 2 Availability Zones 
+- Azure Monitor can also monitor on-prem computers
+- Azure Monitor CAN NOT send alerts to AD security groups.
+- Azure Monitor can trigger alerts based on data in an Azure Log Analytics workspace. 
+- Multiple Azure VMs, give access to an on-prem network > You need a virtual network gateway and a gateway subnet. 
+
+#### Part 10 (131-140)
