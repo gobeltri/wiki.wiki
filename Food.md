@@ -34,6 +34,44 @@
 
 # Planning & Historical
 
+## 25.11.24 - 01.12.24
+#### Compra
+- Solomillo de cerdo
+- 1 pollo entero (caldo y arroz)
+- 1 Conejo.
+- Apio
+- Col (chucrut)
+
+#### Lunes
+- Co: Pasta con champiñones y nata
+- Ce: Salteado de tofu con coliflor hervida.
+
+#### Martes
+- Co: Lentejas con verduras y chorizo.
+- Ce: Tortilla francesa + Brócoli.
+
+#### Miércoles
+- Co: Estofado de caza.
+- Ce: 
+
+#### Jueves
+- Co: Lentejas con verduras y chorizo.
+- Ce: Salmón con patatas cocidas.
+
+#### Viernes
+- Co: Arroz con pollo y conejo.
+- Ce: 
+
+#### Sábado
+- Co: 
+- Ce: 
+
+#### Domingo
+- Co: 
+- Ce: 
+
+---
+
 ## 18.11.24 - 24.11.24
 
 #### Lunes
@@ -53,16 +91,16 @@
 - Ce: Salteado de tofu con judías verdes.
 
 #### Viernes
-- Co: Ensalada de habichuelas con atún y cebolla.
-- Ce: Tortilla francesa con coliflor hervida.
+- Co: Crema de champiñones + Pasta con salsa de pimientos.
+- Ce: Salteado de tofu con judías verdes + 1 muslo de pollo.
 
 #### Sábado
-- Co: Lentejas con zanahoria, puerro y patata.
+- Co: Pollo asado con arroz.
 - Ce: CHEAT - Raclette session
 
 #### Domingo
-- Co: 
-- Ce: 
+- Co: CHEAT - Huevos rotos con jamón.
+- Ce: Salmón con pepinillos y brotes.
 
 ---
 
