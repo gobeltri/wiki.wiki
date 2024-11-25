@@ -40,7 +40,7 @@
 - 1 pollo entero (caldo y arroz)
 - 1 Conejo.
 - Apio
-- Col (chucrut)
+- Col (chucrut) - https://www.youtube.com/watch?v=XjSnECug3oI&t=10s
 
 #### Lunes
 - Co: Pasta con champiñones y nata
