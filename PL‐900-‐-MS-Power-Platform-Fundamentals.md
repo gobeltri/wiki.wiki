@@ -24,4 +24,26 @@ https://learn.microsoft.com/en-us/training/paths/power-plat-fundamentals/
   - Configuratble in MPP admin center.
 - Data protection - TLS (Transport Security Layer)
 - Accesibility - vision, hearing...
-- MS Dataverse...
+- MS Dataverse
+  - Different from traditional databases - besides tables, it incorporates security, logic, data and storage into a central point.
+  - Behind the scenes, it powers many MS Dynamics 365 solutions.
+  - Categories: Security (authentication...), Logic, Data (report on your data), Storage (physical data in Azure cloud), Integration
+  - Scalability: tables can hold millions of items and you can extend storage in each instance to 4 TB. Amount of data available in your instance is based on the number and type of licenses. Incremental storage can be purchased above standard licensing.
+  - Common Data Model is the baseis of MS Dataverse database and uses a Common Data Model schema. Standard tables of the solution are the same.
+  - Types of tables: Standard (out-of-the-box, customizable), Managed (non-customizable and imported as part of a managed solution), Custom (unmanaged tables imported from unmanaged solution or new tables created in Dataverse environment).
+  - Columns: have data types.
+  - Relationships: relational databases. Two more common: One-to-many, many-to-many. https://learn.microsoft.com/en-us/power-apps/maker/data-platform/create-edit-entity-relationships
+  - Business logic: business rules (defined at data layer). i.e. required field.
+  - Dataflows: ingest, transform and load data into MS Dataverse enironments, Power BI workspaces or your org's Azure Data Lake Storage account. created using Power Query (i.e. Excel and Power BI). Trigger dataflows to run either on demand or automatically on a schedule.
+  - Common Data Model: Microsoft's Common Data Model, extensive metadata system. Instead of building a new data model for your app, you can use the table definitions available to you. Common Data Model definitions are open and available. MS continues to extend the Common Data Model in collaboration with many partners and SMEs > Industry accelerators (Automotive, Banking, Healthcare, Higher education, Non-profit).
+- Power Platform connectors
+  - Data Sources: tabular data (structured table format - Dataverse, Sharepoint, SQL server) vs Function-based data (uses functions to interact with data source).
+  - Connectors are bridges from data source to your app, workflow or dashboard.
+  - Power Platform has more than 1000 connectors available to common data sources.
+  - Standard connectors (Sharepoint, Outlook, Youtoube, Github, Google Drive...) 
+  - Premium connectors (require licensing - SQL Server, Survey Monkey, Mailchimp). Standard comes with your M365 subscription. Premium when you have the appropliate standalone plans (Power Apps per user plan or Power Automate per user plan)
+  - Custom connectors - you can build custom connectors. Sending information back and forth acrosss APIs. Connectors are function-based. Required Power Apps per app or per user plan.
+    - Using a blank custom connector
+    - Using an OpenAPI definition.
+  - Triggers (in Power Automate only and prompt a flow to begin, time based, action based).
+  - Actions - in Power Automate and Power Apps. Allows interaction with data source by some function.
