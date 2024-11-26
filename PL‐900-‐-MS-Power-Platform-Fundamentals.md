@@ -1,6 +1,3 @@
-PL-900 - MS Power Platform Fundamentals
-=======================================
-
 https://learn.microsoft.com/en-us/training/paths/power-plat-fundamentals/
 
 ## Describe the business value of the Microsoft Power Platform - 26.11.24
