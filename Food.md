@@ -35,24 +35,18 @@
 # Planning & Historical
 
 ## 25.11.24 - 01.12.24
-#### Compra
-- Solomillo de cerdo
-- 1 pollo entero (caldo y arroz)
-- 1 Conejo.
-- Apio
-- Col (chucrut) - https://www.youtube.com/watch?v=XjSnECug3oI&t=10s
 
 #### Lunes
 - Co: Pasta con champiñones y nata
-- Ce: Salteado de tofu con coliflor hervida.
+- Ce: Caldo de ave + Salteado de tofu con judías.
 
 #### Martes
 - Co: Lentejas con verduras y chorizo.
-- Ce: Tortilla francesa + Brócoli.
+- Ce: Caldo de ave con pollo y fideos.
 
 #### Miércoles
 - Co: Estofado de caza.
-- Ce: 
+- Ce: Solomillo de cerdo con coliflor.
 
 #### Jueves
 - Co: Lentejas con verduras y chorizo.
