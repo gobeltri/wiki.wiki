@@ -47,3 +47,24 @@ https://learn.microsoft.com/en-us/training/paths/power-plat-fundamentals/
     - Using an OpenAPI definition.
   - Triggers (in Power Automate only and prompt a flow to begin, time based, action based).
   - Actions - in Power Automate and Power Apps. Allows interaction with data source by some function.
+
+## Describe how to build applications with Microsoft Power Apps - 26.11.24
+- Canvas applications
+  - Task or screen focused
+  - Custom UI, Device integration, easily embeddable
+- Model driven apps
+  - Always built from data in Dataverse.
+  - Back office / process focused
+  - Responsive / consistent UI, user personalization, data relationship navigation, security trimming of UI.
+- Play creating a Canvas App with data source an excel file stored in OneDrive for Business.
+  - Power Apps components: Power apps studio, App format (tablet/mobile), Connectors, Galleries, Forms, Input controls, Intelligent Controls, Functions, Responsive Containers, Copilot in Power Apps, App Creation. 
+- Model-driven apps
+  - Data components: Table, Column, Relationship and Choice.
+  - User inteface components: App, Site Map, Form, View.
+  - Logic components: Business Process Flow, Business rule, Flows
+  - Visualization: Chart, Dashboard, Embedded Power BI
+  - App designer: Building model-driven apps
+  - New content in application: Dataverse table, Dashboard, Navigation link, Web resource (developers), Custom page (canvas).
+  - Testing application: Play
+  - Coauthoring: collaborate in real time when building model-driven apps
+  - Copilot in model-driven apps: ask questions about their data, provide suggestions to help filling out forms.
