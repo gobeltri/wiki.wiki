@@ -68,3 +68,67 @@ https://learn.microsoft.com/en-us/training/paths/power-plat-fundamentals/
   - Testing application: Play
   - Coauthoring: collaborate in real time when building model-driven apps
   - Copilot in model-driven apps: ask questions about their data, provide suggestions to help filling out forms.
+
+## Describe building automation with MS Power Automate - 27.11.24
+- Flows: 
+  - Business process flows - model-driven apps
+    - Sales Process, Case Resolution, Event Planning, Selling a home.
+  - Cloud flows - triggers and actions
+    - Connectors (+1000 prebuilt)
+      - MS Sharepoint, Outlook.com (personal email), Office 365 Outlook (business), MS Forms, MS Teams..
+    - Automated flows (event based), instant flows (click), scheduled
+    - Copilot: help building flows, help debugging
+
+  - Desktop flows - RPA. Record actions on your desktop or within a web browser, then trigger a flow to perform the process for you. You can pass data in or get data out of the process. Can be triggered manually or from a cloud flow.
+    - Add steps or record.
+    - Test: Run button
+- Applications:
+  - Power Automate Portal - make.powerautomate.com
+  - Power Automate Mobile
+  - Power Automate Desktop
+- Power Apps in Teams, that use Dataverse for Teams.
+- Process mining - helps identify bottlenecks and inefficiencies in processes
+  - Templates: Azure templates (Azure DevOps, Logic Apps, Durable functions), Finance and operations templates, Power Platform templates.
+- Example of value you want and desired output
+
+## Describe the capabilities of Power BI - 27.11.24
+- Modalities: Power BI Windows desktop app, Power BI service (SaaS) and Mobile app
+- Power BI elements: 
+  - Capacities - set of resources to host and deliver your Power BI content 
+    - Shared - default option
+    - Dedicated - requires subscription
+  - Workspaces - containers for dashboards, reports, datasets and dataflows 
+    - My workspace
+    - Workspaces - all members require Power BI Pro license
+    - An app is a collection of dashboards and reports built to deliver key metrics to the Power BI consumers in your organization. Apps are interactive, but consumers can't edit them. App consumers do not need Pro licenses.
+  - Semantic models - collection of data that you import or connet to.
+  - Reports - one or more pages of visualizations.
+  - Dashboards - single canvas that contains 0-n widgets.
+  - Template Apps - enable Power BI partners to build Power BI apps with little or no codeing and deploy them to any Power BI customer.
+- Cleaning and transforming data in Power BI Desktop.
+  - 3 views: Report view (queries by compelling visualizations), Data view (data model format, add measures, create columns...), Model view (graphical representation of relationships and manage/modify).
+  - Power Query Editor. Also clicking on Transform Data icon.
+- Power BI's insights feature
+  - Works out-of-the-box on any report
+  - Insights for: reports, individiual visuals, dahsboard tiles, datasets, data models in Power Query (pretrained ML models from Azure Cognitive Services).
+  - 3 types of insights: anomalies (significant, recent or summary), trends (long, steep, recent, reversal), KPI analysis (current value against defined target).
+
+## Demonstrate the capabilities of Microsoft Power Pages - 27.11.24
+- Creating, hosting, and administering modern external-facing business websites.
+- Based on Bootstrap
+- Makers can collaborate with pro developers in fusion teams to extend the functionality using Visual Studio Code and the Power Platform Command-Line Interface (CLI) to create powerful business application websites.
+- Steps
+  - Create a website (templates: Government, Education, Financial). Up to 15-30 minutes.
+  - Use design studio. Broken down into workspaces (Pages, Styling, Data, Set up).
+  - Create Pages (templates or custom layouts).
+  - Brand your site
+  - Connecting to data. Makers can create and modify Dataverse tables directly in design studio by using Data workspace.
+  - Securing your site
+- Copilot - create new site or amend an existing site.
+  - Create relevant website copy and provide image suggestions for a webpage.
+  - Retrieve protected website content for authenticated users and public website content for anonymous users.
+  - Create forms and Dataverse tables.
+
+## Describe the AI authoring experience in Power Platform - 27.11.24
+- Components: Topics, Entities, Actions, Generative AI, Publishing
+- AI Builder
