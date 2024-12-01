@@ -18,6 +18,7 @@
 - Estofado de caza con cebolla, zanahoria y patatas
 - Pasta integral con calabaza, setas y nata. Cheddar rallado.
 - Arroz con hígado de pollo, puerro y cebolla.
+- Olla gitana
 
 ## Meriendas
 - Cereales con fruta, semillas y leche.
@@ -34,6 +35,45 @@
 
 # Planning & Historical
 
+## 01.12.24 - 08.12.24
+
+#### Compras
+- Calabaza
+- Brocoli
+- Champiñones
+- Pimiento amarillo
+- Dorada o lubina
+
+#### Lunes
+- Co: Macarrones con tomate y atún.
+- Ce: Salteado de seitán con brócoli.
+
+#### Martes
+- Co: Olla gitana.
+- Ce: Salmón con patatas cocidas.
+
+#### Miércoles
+- Co: RESTAURACE
+- Ce: Tortilla francesa con brócoli.
+
+#### Jueves
+- Co: Olla gitana.
+- Ce: Verduras asadas (remolacha) con tofu.
+
+#### Viernes
+- Co: Asado de lubina con patata y puerro.
+- Ce: 
+
+#### Sábado
+- Co: 
+- Ce: 
+
+#### Domingo
+- Co: 
+- Ce: 
+
+---
+
 ## 25.11.24 - 01.12.24
 
 #### Lunes
@@ -49,20 +89,20 @@
 - Ce: Solomillo de cerdo con coliflor.
 
 #### Jueves
-- Co: Lentejas con verduras y chorizo.
+- Co: Restaurante - Vrabec con espinacas.
 - Ce: Salmón con patatas cocidas.
 
 #### Viernes
-- Co: Arroz con pollo y conejo.
-- Ce: 
+- Co: Lentejas con verduras y chorizo.
+- Ce: Tofu con solomillo y coliflor.
 
 #### Sábado
-- Co: 
-- Ce: 
+- Co: CHEAT - Koleno Tisnov
+- Ce: Chlebicky
 
 #### Domingo
-- Co: 
-- Ce: 
+- Co: Arroz con costillejas.
+- Ce: Caldo de ave con pollo y fideos.
 
 ---
 
