@@ -132,3 +132,6 @@ https://learn.microsoft.com/en-us/training/paths/power-plat-fundamentals/
 ## Describe the AI authoring experience in Power Platform - 27.11.24
 - Components: Topics, Entities, Actions, Generative AI, Publishing
 - AI Builder
+
+## Practice exams
+- 03.12.2024 - FAIL 60% > https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/practice/results?assessmentId=34&practice-assessment-type=certification&snapshotId=bfa97c62-6190-49ae-b286-6363b5417218
