@@ -133,5 +133,40 @@ https://learn.microsoft.com/en-us/training/paths/power-plat-fundamentals/
 - Components: Topics, Entities, Actions, Generative AI, Publishing
 - AI Builder
 
-## Practice exams
-- 03.12.2024 - FAIL 60% > https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/practice/results?assessmentId=34&practice-assessment-type=certification&snapshotId=bfa97c62-6190-49ae-b286-6363b5417218
+## Practice exam - 03.12.2024
+- FAIL 60% > https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/practice/results?assessmentId=34&practice-assessment-type=certification&snapshotId=bfa97c62-6190-49ae-b286-6363b5417218
+- Power BI Business Q&A - ask a question using natural language.
+- A Power BI report or dashboard can be embedded inside a Power Apps portal
+- Power Automate flows: instant (click on mobile), automated (events), scheduled
+- Environments 
+  - Sandbox: dev/test, separate from prod, can be shared with any user in the MS Entra ID tenant to which environment is associated. 
+  - Trial: maximum of 30 days and limited to single user
+  - MS Dataverse for Teams: restricted to users who are members of the team.
+  - Default: it cannot be backuped.
+- Prevent external leak of corporate data > Data policies (preventing connection to 2 different data sources). - DLP: Data loss prevention policies.
+- Model-driven apps - user acess >> Dataverse security group, and not M365 security group.
+- No company data can be used with Third party connectors >> Data loss prevention policy
+- Microsoft Dataverse vs MS Dataverse for Teams: unique features of former are auditing, multiple business units, multiple currency support and mobile offline. Both support the file and image data type, integration with Power Automate cloud flows and relational storage. - https://learn.microsoft.com/en-us/power-apps/teams/data-platform-compare
+- Dataverse - Lookup is the same as foreign key in a RelDB.
+- Column types in Dataverse: Choice, Choices, Yes/No, 
+- Power BI service unique features: Dashboards, Workspaces
+- Power BI desktop unique features: Measures
+- Both Power BI features: Reports, Visualizations
+  - https://learn.microsoft.com/en-us/power-bi/fundamentals/service-service-vs-desktop
+- Power BI visualizations: Line chart, Map, Combo charts, Decomposition tree, KPIs... https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a
+- Power BI row count measure: Y-axis
+- Power BI dashboard for mobiles apps: Edit phone view
+- Power BI dashboard : pin visualizations or use the Q&A question box (allows asking questions on data and also generate visualiations that can be pinned to the dashboard).
+- Print in Power Apps a currency value: Text("Currency value", “$#, ###0.00”))
+- Allow suppliers to register themselves >> Portal app, not canvas
+- Power FX - Collections are sometimes used to hold global variables or make a temporary copy of a data source
+- A canvas app has a minimum of one screen. A screen is a container of other controls: Gallery, List box, dropdown, combo box, radio buttons
+- Model-driven apps adjust UI automatically in response to device changes in orientation or screen resolution. Can embed Power BI dashboards. Guide users by using business process flows.  
+  - https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/model-driven-app-overview
+- Power Automate - modify a cloud flow: never from Power Automate Desktop. But you can from Power Automate mobile app.
+- Desktop flows: RPAs
+- Power Pages: caputuring data from customers
+- Power Pages templates: Scenario-based, Site design. Dynamics 365 templates require the corresponding Dynamics 365 app to be installed in the environment.
+- Share Dataverse data with external users: list, form. Not text
+- Copilot studio understanding NL phrases: custom entities!
+- AI Builder: sentiment analysis, text recognition, language detection
