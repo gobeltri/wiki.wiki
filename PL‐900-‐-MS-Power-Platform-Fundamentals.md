@@ -170,3 +170,20 @@ https://learn.microsoft.com/en-us/training/paths/power-plat-fundamentals/
 - Share Dataverse data with external users: list, form. Not text
 - Copilot studio understanding NL phrases: custom entities!
 - AI Builder: sentiment analysis, text recognition, language detection
+
+## Practice exam 2 - 03.12.2024
+- PASS 78% - https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/practice/results?assessmentId=34&practice-assessment-type=certification&snapshotId=0e65b995-3fd9-4bd6-9dbe-cc198b4d19c5
+
+- AI Builder - When a model is published, the model is available only to the maker unless it is explicitly shared with other users. Training or publishing a model does not make it available for users.
+- Canvas apps can embed individual tiles from Power BI dashboard but not entire dashboards. Model-drivel apps can add a Power BI dashboard.
+- Model-driven apps - Subarea in sitemap can be used to show tables/ dashboards/custom pages. You can add multiple subareas to a group. A group in Sitemap cannot be linked to show a table. Area can have multiple groups and each group can have multiple subareas. An area cannot be used to show a table. Area > Group > Subarea > tables..
+- Model-driven apps - The view designer allows you to select the columns from the table to be shown and define the filter criteria for the rows to be shown in the view. The view designer also allows you to specify the sorting behavior of the rows in the view. The app designer determines which view is included in the app, not the view designer. All views can be filtered by the user in a model-driven app.
+- Power Platform environments - The developer environment type is intended to be used by its owner and is available as long as it is actively used. The default environment type is automatically provisioned by the system and cannot be created for single users. 
+- Power BI - There is a template app available in the Power BI Apps marketplace for GitHub that contains prebuilt visualizations on repository usage including commits and pull requests. GitHub repositories contain source code for building applications.
+- Power BI reports - A report can be tied to a single data set and have multiple pages. 
+- Dataverse out-of-the-box tables - Several standard tables, also known as out-of-the-box tables, are included with a Microsoft Dataverse environment. The Currency table is one of those tables. An activity table holds the type of information for which an entry can be made on a calendar. The Currency table is not an activity table. Custom tables are unmanaged tables that were created directly in the Microsoft Dataverse environment. 
+- Custom connectors - The Premium HTTP connector and a custom connector can fetch data from a custom API. 
+- Approvals cloud flow - Microsoft Teams has an Approvals app that displays approvals and their status. The Power Automate portal displays approvals and their status under the Action Items menu
+- Power automate cloud flow - You can configure the run after option to execute an action if the flow step has failed. If a step fails, the condition after that shall never be reached. The retry policy determines the number of times the flow will attempt a step if it fails.
+
+
