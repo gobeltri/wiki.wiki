@@ -186,4 +186,12 @@ https://learn.microsoft.com/en-us/training/paths/power-plat-fundamentals/
 - Approvals cloud flow - Microsoft Teams has an Approvals app that displays approvals and their status. The Power Automate portal displays approvals and their status under the Action Items menu
 - Power automate cloud flow - You can configure the run after option to execute an action if the flow step has failed. If a step fails, the condition after that shall never be reached. The retry policy determines the number of times the flow will attempt a step if it fails.
 
+## Practice exam 3 - 04.12.2024
+- PASS 94% - https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/practice/results?assessmentId=34&practice-assessment-type=certification&snapshotId=1ca60dc7-91ad-4832-8ae8-aa91338bed6a
 
+- AI Builder - Choose an AI model type. > Connect data. > Tailor your AI model. > Train your AI model. > Use insights from your AI model. When you tailor your model, you can adjust your model based on your needs. Training happens automatically. Using insights from your AI model is where you can use insights from your model to adjust it to perform better. Adjusting your AI model type is not a part of the life cycle, nor is resolving model type issues.
+- DLP policies allow classifying connectors as business, non-business, and blocked.
+- Power BI - The Modeling view allows viewing a diagram of available tables and their relationships with each other. 
+- Power BI Desktop - Creating a new column inside the model is a way to add a calculated column.
+- Power BI Desktop - From the data section, you can use the manage relationships option to create a relationship between two tables. From the model section in Power BI Desktop, a relationship can be created by using the Manage relationship option.
+- Model-driven app - You need to add the contact job titles in the list of contacts that is displayed in the account form. The contact view that is displayed in the account form needs to be modified to include the contact’s job title. The account form is used to display the list of contacts (view) but doesn’t define which columns appear in it.
