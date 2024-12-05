@@ -1,4 +1,4 @@
-https://learn.microsoft.com/en-us/training/paths/power-plat-fundamentals/
+https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/?practice-assessment-type=certification
 
 ## Describe the business value of the Microsoft Power Platform - 26.11.24
 - GPT: Generative Pretrained Transformers
