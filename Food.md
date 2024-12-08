@@ -35,14 +35,47 @@
 
 # Planning & Historical
 
-## 01.12.24 - 08.12.24
+## 09.12.24 - 16.12.24
 
 #### Compras
-- Calabaza
-- Brocoli
-- Champiñones
-- Pimiento amarillo
+- Pavo
 - Dorada o lubina
+- Salmón
+- Coliflor
+- Patatas
+- Zanahorias
+
+#### Lunes
+- Co: Lentejas con chorizo.
+- Ce: Salteado de tofu con calabacín y champis.
+
+#### Martes
+- Co: Pechuga de pavo con bulgur con brócoli
+- Ce: Salmón con patatas cocidas.
+
+#### Miércoles
+- Co: Lentejas con chorizo.
+- Ce: Tortilla francesa con coliflor.
+
+#### Jueves
+- Co: Asado de dorada con patatas
+- Ce: Salteado de tofu con coliflor.
+
+#### Viernes
+- Co: 
+- Ce: 
+
+#### Sábado
+- Co: 
+- Ce: 
+
+#### Domingo
+- Co: 
+- Ce: 
+
+---
+
+## 01.12.24 - 08.12.24
 
 #### Lunes
 - Co: Macarrones con tomate y atún.
@@ -53,7 +86,7 @@
 - Ce: Salmón con patatas cocidas.
 
 #### Miércoles
-- Co: RESTAURACE
+- Co: Asado de verduras con pavo.
 - Ce: Tortilla francesa con brócoli.
 
 #### Jueves
@@ -62,15 +95,15 @@
 
 #### Viernes
 - Co: Asado de lubina con patata y puerro.
-- Ce: 
+- Ce: CHEAT - Bowl carne mechada con patatas fritas.
 
 #### Sábado
-- Co: 
-- Ce: 
+- Co: Bulgur con brócoli.
+- Ce: Olivas, picos, zanahoria, humus.
 
 #### Domingo
-- Co: 
-- Ce: 
+- Co: Huevos revueltos con olivas y salmón aumado.
+- Ce: Salteado de calabacín con champis.
 
 ---
 
