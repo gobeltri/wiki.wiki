@@ -37,6 +37,39 @@
 
 ## 09.12.24 - 16.12.24
 
+
+#### Lunes
+- Co: Pasta con salsa de tomate y calabacín, queso.
+- Ce: Salmón con chucrut.
+
+#### Martes
+- Co: Guiso de garbanzos con setas con arroz.
+- Ce: Salteado de tofu con coliflor
+
+#### Miércoles
+- Co: Asado de pollo con patatas.
+- Ce: Treska con ensalada.
+
+#### Jueves
+- Co: Guiso de garbanzos con setas con arroz.
+- Ce: Salteado de tofu con coliflor.
+
+#### Viernes
+- Co: 
+- Ce: 
+
+#### Sábado
+- Co: 
+- Ce: 
+
+#### Domingo
+- Co: 
+- Ce: 
+
+--
+
+## 09.12.24 - 16.12.24
+
 #### Compras
 - Pavo
 - Dorada o lubina
@@ -58,20 +91,20 @@
 - Ce: Tortilla francesa con coliflor.
 
 #### Jueves
-- Co: Asado de dorada con patatas
-- Ce: Salteado de tofu con coliflor.
+- Co: Restaurace - Chicken curry
+- Ce: Salmón y ensalada con queso.
 
 #### Viernes
-- Co: 
-- Ce: 
+- Co: Couscous con brocoli y tofu.
+- Ce: Pechuga de pollo francés con chucrut.
 
 #### Sábado
-- Co: 
-- Ce: 
+- Co: CHEAT - Restaurace - Burguer con coleslaw
+- Ce: CHEAT - Tapas
 
 #### Domingo
-- Co: 
-- Ce: 
+- Co: Asado de rolada de cordero con puré de patatas
+- Ce: Tortilla francesa, salchicha y chucrut.
 
 ---
 
