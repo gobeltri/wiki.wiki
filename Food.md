@@ -35,6 +35,58 @@
 
 # Planning & Historical
 
+## 12.1.25 - 17.1.25
+
+#### Compras
+- Tofu
+- Judías
+- Sepia
+- Solomillo de cerdo
+- Lubina
+- Huevos
+- Chorizo
+- Alubias
+- Pimiento
+- Tomates
+- Puerro
+- Apio
+- Cebolla
+- Mozzarella
+- Yogures
+- Manzanas
+- Plátanos
+- 
+
+#### Lunes
+- Co: Arroz y verduras.
+- Ce: Salteado de tofu con calabacín
+
+#### Martes
+- Co: Papas con choco.
+- Ce: Tortilla francesa con ensalada
+
+#### Miércoles
+- Co: Asado de lubina con patatas.
+- Ce: Salteado de tofu con judías.
+
+#### Jueves
+- Co: Lentejas con chorizo
+- Ce: Ensalada de alubias con huevo duro.
+
+#### Viernes
+- Co: Guiso de albondigas de bacalao.
+- Ce: Solomillo de cerdo con ensalada
+
+#### Sábado
+- Co: Arroz y costillejas.
+- Ce: 
+
+#### Domingo
+- Co: 
+- Ce: 
+
+--
+
 ## 16.12.24 - 22.12.24
 
 
