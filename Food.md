@@ -49,7 +49,7 @@
 
 #### Miércoles
 - Co: Asado de pollo con patatas.
-- Ce: Solomillo de cerdo con judías verdes.
+- Ce: Solomillo de cerdo con menestra.
 
 #### Jueves
 - Co: Lentejas con chorizo.
@@ -57,7 +57,7 @@
 
 #### Viernes
 - Co: Guiso de albondigas de bacalao.
-- Ce: Solomillo de cerdo con ensalada
+- Ce: Salteado de tofu con judías verdes
 
 #### Sábado
 - Co: 
