@@ -35,27 +35,41 @@
 
 # Planning & Historical
 
-## 12.1.25 - 17.1.25
-
+## 31.3.25 - 6.4.25
 #### Compras
-- Tofu
-- Judías
-- Sepia
-- Solomillo de cerdo
-- Lubina
-- Huevos
-- Chorizo
-- Alubias
-- Pimiento
-- Tomates
-- Puerro
-- Apio
-- Cebolla
-- Mozzarella
-- Yogures
-- Manzanas
-- Plátanos
-- 
+- Panenka
+
+#### Lunes
+- Co: Espaguetti con salsa de tomate y calabacín. 
+- Ce: Salteado de tofu con calabacín
+
+#### Martes
+- Co: Lentejas con chorizo.
+- Ce: Ensalada de alubias con huevo duro.
+
+#### Miércoles
+- Co: Asado de pollo con patatas.
+- Ce: Solomillo de cerdo con judías verdes.
+
+#### Jueves
+- Co: Lentejas con chorizo.
+- Ce: Tortilla francesa con ensalada
+
+#### Viernes
+- Co: Guiso de albondigas de bacalao.
+- Ce: Solomillo de cerdo con ensalada
+
+#### Sábado
+- Co: 
+- Ce: 
+
+#### Domingo
+- Co: 
+- Ce: 
+
+--
+
+## 12.1.25 - 17.1.25 
 
 #### Lunes
 - Co: Arroz y verduras.
