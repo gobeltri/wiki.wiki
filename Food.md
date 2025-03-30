@@ -38,6 +38,7 @@
 ## 31.3.25 - 6.4.25
 #### Compras
 - Panenka
+- Zanahoria
 
 #### Lunes
 - Co: Espaguetti con salsa de tomate y calabacín. 
