@@ -15,3 +15,9 @@
 ### 3.2. Naturaleza química del material hereditario
 ### 3.3. Las Copias para la Herencia: Duplicación del ADN
 
+## 4. La información genética
+### 4.1. La Expresión Génica: la Información en Acción
+#### 4.1.1. La Transcripción
+#### 4.1.2. La Maduración del ARN
+### 4.2. El Lenguaje de la Vida: El Código Genético
+#### 4.2.1. La Traducción
